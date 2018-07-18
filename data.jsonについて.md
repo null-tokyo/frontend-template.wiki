@@ -1,10 +1,25 @@
-# Base
+# Settings
+## Base
 サイト共通の内容を設定する。
 ページごとの設定がない場合はBaseが採用される
 
-# Pages
+## Pages
 各ページごとの設定がされる
 
+## Properties
+### url
+サイトのURLを設定します。
+
+### title
+サイトのタイトルを設定します。トップページ以外は以下の形式になります。
+```js
+pages.title + base.separator + base.title
+```
+
+### separator
+
+
+# Sample
 ```json
 {
     "base": {
